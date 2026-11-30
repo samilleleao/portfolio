@@ -4,27 +4,181 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SDP — Spa dos Pés — Samille Leão</title>
+<meta name="description" content="Estudo de caso de handoff para desenvolvimento: Design System, grid, componentes com estados, regras de negócio, tokens e checklist do site SDP Spa dos Pés.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:wght@500;600&family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="../css/site.css">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
 </head>
 <body>
 <div class="progress" aria-hidden="true"></div>
-<header class="top"><div class="wrap"><a class="back" href="../#cases">← Voltar aos cases</a><a class="brand" href="../" aria-label="Samille Leão, início"><span class="logo" aria-hidden="true"></span></a></div></header>
+
+<header class="top">
+  <div class="wrap">
+    <a class="back" href="../#cases">← Voltar aos cases</a>
+    <a class="brand" href="../" aria-label="Samille Leão, início"><span class="logo" aria-hidden="true"></span></a>
+  </div>
+</header>
+
 <main>
-<section class="stage cover"><div class="wrap cover-grid"><div>
-<p class="label">Case study · UX/UI Design · Design System</p>
-<h1><span class="ln"><span>SDP</span></span><span class="ln"><span>Spa dos Pés</span></span></h1>
-<p class="tagline">Uma clínica de podologia e bem-estar transformada em produto digital moderno, intuitivo e acessível.</p>
-<dl class="facts"><div><dt>Plataformas</dt><dd>Desktop e mobile</dd></div><div><dt>Atuação</dt><dd>UX/UI Design</dd></div><div><dt>Foco</dt><dd>Design System e handoff</dd></div></dl></div>
-<div class="cover-media"><img src="../img/sdp-capa.jpg" alt="Site SDP Clínica e Spa Podológico aberto num notebook"></div>
-</div></section>
-<div class="wrap case-layout">
-<aside class="toc" aria-label="Capítulos do case"><p class="label">Neste case</p><ol><li><a href="#contexto">Contexto e desafio</a></li><li><a href="#produto">Arquitetura e fluxos</a></li><li><a href="#ux">Experiência do usuário</a></li><li><a href="#ui">Design System</a></li><li><a href="#handoff">Handoff</a></li><li><a href="#resultados">Resultados e aprendizados</a></li></ol></aside><div class="chapters"><section class="chapter" id="contexto"><header class="reveal"><p class="label">01 · Contexto e desafio</p><h2>Do atendimento presencial ao digital</h2></header><!-- Para completar: problema do cliente, público e objetivos de negócio --><p class="intro reveal">O SDP precisava de uma experiência digital à altura do cuidado oferecido na clínica, e de uma base que o time de desenvolvimento conseguisse implementar e escalar.</p><div class="callout reveal"><small>Desafio</small>Como criar uma experiência moderna e acessível que também fosse consistente e fácil de implementar?</div></section><section class="chapter" id="produto"><header class="reveal"><p class="label">02 · Arquitetura e fluxos</p><h2>Organizar antes de desenhar</h2></header><!-- Para completar: sitemap e fluxo de agendamento --><p class="intro reveal">Estruturei a arquitetura da informação e os fluxos principais da plataforma, como conhecer os serviços e agendar uma sessão.</p></section><section class="chapter" id="ux"><header class="reveal"><p class="label">03 · Experiência do usuário</p><h2>Wireframes e protótipos</h2></header><!-- Para completar: principais decisões de layout e navegação --><p class="intro reveal">Criei wireframes e protótipos de alta fidelidade para desktop e mobile.</p></section><section class="chapter" id="ui"><header class="reveal"><p class="label">04 · Design System</p><h2>Componentes, estados e tokens</h2></header><p class="intro reveal">Desenvolvi um Design System com componentes reutilizáveis, tokens e padrões visuais. Cada componente tem seus estados documentados: default, hover, pressed, disabled e loading.</p><div class="swatches reveal"><button class="sw" type="button" data-hex="#4B2E1E"><i style="background:#4B2E1E"></i><span>Primary<b>#4B2E1E</b></span></button><button class="sw" type="button" data-hex="#5A3825"><i style="background:#5A3825"></i><span>Primary hover<b>#5A3825</b></span></button><button class="sw" type="button" data-hex="#F7F2E0"><i style="background:#F7F2E0"></i><span>Background<b>#F7F2E0</b></span></button><button class="sw" type="button" data-hex="#FFFFFF"><i style="background:#FFFFFF"></i><span>Surface<b>#FFFFFF</b></span></button><button class="sw" type="button" data-hex="#B8D188"><i style="background:#B8D188"></i><span>Success<b>#B8D188</b></span></button><button class="sw" type="button" data-hex="#E65A54"><i style="background:#E65A54"></i><span>Error<b>#E65A54</b></span></button></div></section><section class="chapter" id="handoff"><header class="reveal"><p class="label">05 · Handoff</p><h2>Uma transição clara para o desenvolvimento</h2></header><!-- Para completar: exemplo de especificação entregue ao dev --><ul class="checklist"><li class="reveal">Documentei componentes, estados e regras de negócio</li><li class="reveal">Organizei o handoff técnico para facilitar a implementação</li><li class="reveal">Mantive tokens e nomenclatura alinhados entre design e código</li></ul></section><section class="chapter" id="resultados"><header class="reveal"><p class="label">06 · Resultados e aprendizados</p><h2>O que o projeto entregou</h2></header><!-- Para completar: resultado para o cliente, aprendizados e próximos passos --><div class="chips reveal"><span>Arquitetura da Informação</span><span>Design System</span><span>Wireframes e Protótipos</span><span>Developer Handoff</span></div><div class="medium-cta reveal"><div><p class="label">Leitura completa</p><h3 style="margin-top:10px">Quer ver todo o processo?</h3><p>A documentação completa do projeto está no Medium.</p></div><a class="btn solid" href="https://medium.com/@santossamille/sdp-spa-dos-p%C3%A9s-126b0d405216" target="_blank" rel="noopener" data-magnetic>Ler no Medium <span class="arr">→</span></a></div></section></div></div>
-<div class="wrap"><a class="next-case" href="design-em-escala.html"><span>Próximo case</span><b>Design em escala <i>→</i></b></a></div>
+  <section class="stage cover">
+    <div class="wrap cover-grid">
+      <div>
+        <p class="label">Estudo de caso · Handoff para desenvolvimento</p>
+        <h1><span class="ln"><span>SDP</span></span><span class="ln"><span>Spa dos Pés</span></span></h1>
+        <p class="tagline">De um layout bem resolvido a um produto pronto para construir: a especificação que entrega ao desenvolvedor tudo o que ele precisa, sem suposições e sem retrabalho.</p>
+        <dl class="facts">
+          <div><dt>Atuação</dt><dd>UX/UI Designer</dd></div>
+          <div><dt>Foco</dt><dd>Handoff e Design System</dd></div>
+          <div><dt>Plataformas</dt><dd>Desktop, tablet e mobile</dd></div>
+          <div><dt>Entrega</dt><dd>8 seções de especificação</dd></div>
+          <div><dt>Ferramenta</dt><dd>Figma</dd></div>
+          <div><dt>Período</dt><dd>2026</dd></div>
+        </dl>
+      </div>
+      <div class="cover-media"><img src="../img/sdp-capa.jpg" alt="Site SDP Clínica e Spa Podológico aberto num notebook"></div>
+    </div>
+  </section>
+
+  <div class="wrap case-layout">
+    <aside class="toc" aria-label="Capítulos do case">
+      <p class="label">Neste case</p>
+      <ol>
+        <li><a href="#visao">Visão geral</a></li>
+        <li><a href="#ds">Design System</a></li>
+        <li><a href="#grid">Grid e responsividade</a></li>
+        <li><a href="#componentes">Componentes</a></li>
+        <li><a href="#regras">Regras de negócio</a></li>
+        <li><a href="#estados">Estados</a></li>
+        <li><a href="#fluxo">Fluxo técnico</a></li>
+        <li><a href="#tokens">Tokens</a></li>
+        <li><a href="#checklist">Checklist e entrega</a></li>
+      </ol>
+    </aside>
+
+    <div class="chapters">
+      <section class="chapter" id="visao">
+        <header class="reveal"><p class="label">Visão geral</p><h2>O que faltava era o handoff</h2></header>
+        <p class="intro reveal">O SDP já reunia <strong>arquitetura da informação, fluxo de agendamento, estados de erro, landing page, páginas internas, sistema visual consistente e UX writing</strong>. Faltava a camada que transforma o design em produto pronto para construir.</p>
+        <div class="callout reveal"><small>Objetivo</small>Entregar ao desenvolvedor tudo o que ele precisa para implementar com fidelidade, sem suposições e sem retrabalho.</div>
+        <div class="chips-lg reveal"><span>01 · Design System</span><span>02 · Grid e responsividade</span><span>03 · Componentes</span><span>04 · Regras de negócio</span><span>05 · Estados</span><span>06 · Fluxo técnico</span><span>07 · Tokens</span><span>08 · Checklist</span></div>
+        <p class="note reveal">A entrega foi organizada em oito seções, na ordem em que o desenvolvedor precisa delas.</p>
+      </section>
+
+      <section class="chapter" id="ds">
+        <header class="reveal"><p class="label">01 · Design System</p><h2>Fundação visual</h2></header>
+        <p class="intro reveal">Cores, tipografia e estilos nomeados formam a base de todas as telas. A paleta parte do marrom e do creme da marca, com cores de feedback para sucesso e erro.</p>
+        <div class="swatches reveal">
+          <button class="sw" type="button" data-hex="#4B2E1E"><i style="background:#4B2E1E"></i><span>Primary<b>#4B2E1E</b></span></button>
+          <button class="sw" type="button" data-hex="#5A3825"><i style="background:#5A3825"></i><span>Primary hover<b>#5A3825</b></span></button>
+          <button class="sw" type="button" data-hex="#F7F2E0"><i style="background:#F7F2E0"></i><span>Background<b>#F7F2E0</b></span></button>
+          <button class="sw" type="button" data-hex="#FFFFFF"><i style="background:#FFFFFF"></i><span>Surface<b>#FFFFFF</b></span></button>
+          <button class="sw" type="button" data-hex="#B8D188"><i style="background:#B8D188"></i><span>Success<b>#B8D188</b></span></button>
+          <button class="sw" type="button" data-hex="#E65A54"><i style="background:#E65A54"></i><span>Error<b>#E65A54</b></span></button>
+        </div>
+        <p class="note reveal">Clique numa cor para copiar o código.</p>
+      </section>
+
+      <section class="chapter" id="grid">
+        <header class="reveal"><p class="label">02 · Grid e responsividade</p><h2>Um layout, três contextos</h2></header>
+        <p class="intro reveal">A mesma estrutura se adapta a <strong>desktop, tablet e mobile</strong>, com grid e comportamento documentados para cada ponto de quebra.</p>
+        <div class="bp reveal" role="img" aria-label="O mesmo layout em desktop, tablet e mobile">
+          <figure class="bp-d"><span class="bp-screen"><i class="h"></i><i class="r3"></i><i class="b"></i></span><figcaption>Desktop</figcaption></figure>
+          <figure class="bp-t"><span class="bp-screen"><i class="h"></i><i class="r2"></i><i class="b"></i></span><figcaption>Tablet</figcaption></figure>
+          <figure class="bp-m"><span class="bp-screen"><i class="h"></i><i class="r1"></i><i class="b"></i></span><figcaption>Mobile</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="chapter" id="componentes">
+        <header class="reveal"><p class="label">03 · Componentes</p><h2>Documentados com todos os estados</h2></header>
+        <p class="intro reveal">Cada componente vem com os estados que o desenvolvedor vai precisar implementar, para nada ficar à interpretação.</p>
+        <div class="states reveal">
+          <div><span class="cbtn">Agendar</span><small>Default</small></div>
+          <div><span class="cbtn h">Agendar</span><small>Hover</small></div>
+          <div><span class="cbtn p">Agendar</span><small>Pressed</small></div>
+          <div><span class="cbtn d">Agendar</span><small>Disabled</small></div>
+          <div><span class="cbtn l"><i aria-hidden="true"></i>Agendando</span><small>Loading</small></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="regras">
+        <header class="reveal"><p class="label">04 · Regras de negócio</p><h2>O fluxo de agendamento</h2></header>
+        <p class="intro reveal">As regras do agendamento ficaram escritas junto das telas. Um exemplo é a <strong>validação inline</strong> na tela de Resumo.</p>
+        <div class="vform reveal" aria-label="Exemplo de validação inline na tela de Resumo">
+          <div class="vf ok"><label>Nome</label><span class="in">Maria Souza</span></div>
+          <div class="vf err"><label>E-mail</label><span class="in">maria@email</span><small>Formato de e-mail inválido</small></div>
+          <div class="vf err"><label>Telefone</label><span class="in">(47) 9 91</span><small>Número incompleto</small></div>
+          <span class="cbtn d full">Confirmar agendamento</span>
+        </div>
+        <div class="prose reveal"><p>Nome, e-mail e telefone são validados <strong>em tempo real</strong>. As mensagens aparecem sob cada campo, e o botão de confirmação <strong>só é habilitado quando todos os campos obrigatórios passam</strong>.</p></div>
+      </section>
+
+      <section class="chapter" id="estados">
+        <header class="reveal"><p class="label">05 · Estados</p><h2>Loading, vazio, sucesso e erro</h2></header>
+        <div class="grid-4">
+          <div class="box reveal"><span class="ic">Loading</span><h3>Carregando</h3><p>O que a pessoa vê enquanto os dados chegam.</p></div>
+          <div class="box reveal"><span class="ic">Vazio</span><h3>Sem conteúdo</h3><p>Quando ainda não há informação para mostrar.</p></div>
+          <div class="box reveal"><span class="ic">Sucesso</span><h3>Deu certo</h3><p>A confirmação clara de que a ação foi concluída.</p></div>
+          <div class="box reveal"><span class="ic">Erro</span><h3>Algo falhou</h3><p>O que aconteceu e como resolver.</p></div>
+        </div>
+      </section>
+
+      <section class="chapter" id="fluxo">
+        <header class="reveal"><p class="label">06 · Fluxo técnico</p><h2>User flow ponta a ponta</h2></header>
+        <p class="intro reveal">O fluxo técnico mostra o caminho completo do agendamento, com as decisões, validações e estados de cada etapa, para o desenvolvedor saber o que acontece em cada caso.</p>
+      </section>
+
+      <section class="chapter" id="tokens">
+        <header class="reveal"><p class="label">07 · Tokens</p><h2>Uma fonte de verdade para o código</h2></header>
+        <p class="intro reveal">Cores, tipografia, espaçamento e radius exportados como <strong>design tokens</strong>. O desenvolvedor consome direto, sem traduzir valores manualmente.</p>
+        <pre class="code reveal" aria-label="Exemplo de tokens"><span class="c">/* cores */</span>
+--color-primary: <b>#4B2E1E</b>;
+--color-primary-hover: <b>#5A3825</b>;
+--color-background: <b>#F7F2E0</b>;
+--color-surface: <b>#FFFFFF</b>;
+--color-success: <b>#B8D188</b>;
+--color-error: <b>#E65A54</b>;
+<span class="c">/* + tipografia, espaçamento e radius */</span></pre>
+      </section>
+
+      <section class="chapter" id="checklist">
+        <header class="reveal"><p class="label">08 · Checklist e entrega</p><h2>Pronto para implementar</h2></header>
+        <ul class="checklist">
+          <li class="reveal">Design System com estilos nomeados</li>
+          <li class="reveal">Grid e comportamento por ponto de quebra</li>
+          <li class="reveal">Componentes com todos os estados</li>
+          <li class="reveal">Regras de negócio e validações do agendamento</li>
+          <li class="reveal">Estados de loading, vazio, sucesso e erro</li>
+          <li class="reveal">User flow técnico ponta a ponta</li>
+          <li class="reveal">Tokens exportados para o código</li>
+        </ul>
+        <p class="label reveal">Estrutura final no Figma</p>
+        <div class="prose reveal"><p>O arquivo é dividido em <strong>páginas por contexto, na ordem do processo</strong>. O desenvolvedor encontra o que precisa sem perguntar.</p></div>
+        <div class="callout reveal"><small>Considerações finais</small>Com essa estrutura, o SDP deixa de parecer só um "layout bonito" e passa a se comportar como um case real. Nomear estilos, documentar tokens e mapear estados existe para reduzir dúvida e retrabalho, aproximando o que foi desenhado do que chega ao usuário final.</div>
+        <div class="medium-cta reveal">
+          <div>
+            <p class="label">Leitura completa</p>
+            <h3 style="margin-top:10px">Veja todas as telas e especificações</h3>
+            <p>Design System, componentes, fluxo técnico e as telas entregues estão no Medium.</p>
+          </div>
+          <a class="btn solid" href="https://medium.com/@santossamille/sdp-spa-dos-p%C3%A9s-126b0d405216" target="_blank" rel="noopener" data-magnetic>Ler no Medium <span class="arr">→</span></a>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <a class="next-case" href="design-em-escala.html"><span>Próximo case</span><b>Design em escala <i>→</i></b></a>
+  </div>
 </main>
-<footer><div class="wrap"><span>© 2026 Samille Leão · UX/UI Designer</span><a href="../">Início</a></div></footer>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Samille Leão · UX/UI Designer</span>
+    <a href="../">Início</a>
+  </div>
+</footer>
 <script src="../js/site.js"></script>
-</body></html>
+</body>
+</html>
