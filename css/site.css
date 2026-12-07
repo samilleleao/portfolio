@@ -1113,3 +1113,72 @@ main,footer{position:relative;z-index:1}
 .vf small{font-size:12.5px;color:#C23E38;font-weight:600}
 .code{margin:0;background:var(--stage);color:var(--stage-fg);border-radius:18px;padding:22px 24px;font:14px/1.7 var(--font-mono);overflow-x:auto}
 .code b{color:var(--hi);font-weight:500}.code .c{color:var(--stage-muted)}
+
+/* =========================================================
+   NOVA PALETA · claro, muito branco
+   Butter F4D892 · Moss C0B05B · Palm 657652 · Guava F2B6A3
+   Sunset E89C73 · Sangria E36559 · Seabreeze E5E9EB
+   Lagoon 94BEBB · Odyssey 23617E
+   ========================================================= */
+:root,:root[data-theme="dark"]{
+  --bg:#FFFFFF; --surface:#FFFFFF; --ink:#163345; --muted:#5A6B74; --line:#E7E1D6;
+  --accent:#23617E; --accent-soft:#E5E9EB; --accent-ink:#1C4F67; --on-accent:#FFFFFF;
+  --hi:#E36559; --hi-ink:#163345;
+  --butter:#F4D892; --moss:#C0B05B; --palm:#657652; --guava:#F2B6A3; --sunset:#E89C73; --lagoon:#94BEBB; --seabreeze:#E5E9EB;
+  --stage:#F6F0E4; --stage-2:#EFE6D4; --stage-fg:#163345; --stage-muted:#5F6E74; --stage-line:#E3D8C4;
+  --glow:rgba(148,190,187,.38); --glow-2:rgba(244,216,146,.30); --glow-stage:rgba(148,190,187,.30);
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#FFFFFF; --surface:#FFFFFF; --ink:#163345; --muted:#5A6B74; --line:#E7E1D6;
+  --accent:#23617E; --accent-soft:#E5E9EB; --accent-ink:#1C4F67; --on-accent:#FFFFFF;
+  --hi:#E36559; --hi-ink:#163345;
+  --stage:#F6F0E4; --stage-2:#EFE6D4; --stage-fg:#163345; --stage-muted:#5F6E74; --stage-line:#E3D8C4;
+  --glow:rgba(148,190,187,.38); --glow-2:rgba(244,216,146,.30); --glow-stage:rgba(148,190,187,.30);
+  color-scheme:light;
+}}
+/* rótulos nas áreas creme em azul (melhor leitura que o coral) */
+.stage .label{color:var(--accent)}
+.hero h1 .soft{color:var(--lagoon)}
+.hero::before,.stage::before{background:radial-gradient(closest-side,rgba(148,190,187,.55),transparent 70%)}
+.contact::before,.cover::before{background:radial-gradient(closest-side,rgba(242,182,163,.45),transparent 70%)}
+/* botões */
+.btn.solid{background:var(--accent);color:#fff;border-color:var(--accent)}
+.btn.solid:hover{background:var(--hi);border-color:var(--hi);color:#fff}
+.btn.ghost{color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.medium-cta .btn.ghost{color:var(--ink)}
+/* etiquetas e destaques */
+.tag.live{background:var(--butter);color:var(--ink)}
+.status{background:#fff}
+.cursor{background:var(--hi);color:#fff}
+.jrow.to .jsteps span.hot{background:var(--butter);color:var(--ink)}
+.keep .b{background:var(--butter);color:var(--ink)}
+.cmp-row.down .pair i.a{background:var(--guava);color:var(--ink)}
+.queue .track{background:linear-gradient(90deg,var(--hi),var(--butter) 55%,var(--moss))}
+.csd .c{background:#DCEBE9}.csd .s{background:#FBEDC6}.csd .d{background:#F9E0D7}
+/* blocos de destaque em azul */
+.callout{background:var(--accent);color:#fff}
+.callout small{color:var(--butter)}
+.shield-demo{background:var(--accent);color:#fff}
+.shield-demo p{color:rgba(255,255,255,.86)}
+.shield-demo .label{color:var(--butter)!important}
+.disc .opp .sys{background:var(--accent);color:#fff}
+.disc .opp .sys span{color:var(--butter)}
+.kpi{background:var(--stage);border:1px solid var(--stage-line)}
+.kpi strong{color:var(--hi)}
+.ev{background:var(--stage);border:1px solid var(--stage-line)}
+/* card Design em escala no leque e capa modular */
+.tc-esc{background:linear-gradient(160deg,#2B7396,#1C4F67);color:#fff}
+.tc-esc .tc-k{color:var(--butter)}
+.tc-esc .tc-d{color:#D9E8EE}
+.ms-tag{background:var(--ink);color:var(--butter)}
+.ms::before{background:linear-gradient(rgba(35,97,126,.08) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(35,97,126,.08) 1px,transparent 1px) 0 0/28px 28px}
+.ms-cap span b{color:var(--accent)}
+.fan a{box-shadow:0 30px 60px -24px rgba(22,51,69,.35),0 0 0 1px rgba(22,51,69,.06)}
+.fan a .cap{background:rgba(22,51,69,.82)}
+/* cabeçalho e rodapé */
+.top{background:color-mix(in srgb,#FFFFFF 88%,transparent)}
+footer{background:var(--stage)}
+.bigtext .track span:nth-child(even){color:var(--hi)}
+.hero h1 .soft{color:var(--accent)}
